@@ -1,0 +1,30 @@
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 40px;
+    background: white;
+    border-bottom: 1px solid #e5e7eb;
+    position: sticky;
+    top: 0;
+}
+
+.logo{
+    font-size: 24px;
+    font-weight: bold;
+    color: #4f46e5;
+}
+
+.theme-btn{
+    border: none;
+    background: #eef2ff;
+    padding: 10px 14px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.theme-btn:hover{
+    background: #dbeafe;
+}
